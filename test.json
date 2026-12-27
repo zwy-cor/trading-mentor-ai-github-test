@@ -1,0 +1,55 @@
+{
+  "schema": "trading-mentor-ai/github-read-test/v1",
+  "generated_at": "2026-12-27T19:45:00+08:00",
+  "purpose": "独立验证 ChatGPT 能否通过 GitHub Public 仓库完成目录浏览、文件读取、文件下载与完整性核对",
+  "repo": "zwy-cor/trading-mentor-ai-github-test",
+  "visibility": "public",
+  "checksum_algorithm": "SHA-256",
+  "records": [
+    {
+      "id": "T-001",
+      "kind": "text",
+      "title": "ascii-marker",
+      "value": "TM-AI-GITHUB-TEST-ALPHA",
+      "expect_size_bytes": 23
+    },
+    {
+      "id": "T-002",
+      "kind": "number",
+      "title": "calc",
+      "value": 42,
+      "note": "42 是测试用固定值，无业务含义"
+    },
+    {
+      "id": "T-003",
+      "kind": "unicode",
+      "title": "中文标题测试",
+      "value": "太行山·测试串·平顺",
+      "note": "验证 UTF-8 中文读取不乱码"
+    },
+    {
+      "id": "T-004",
+      "kind": "nested",
+      "title": "结构嵌套",
+      "value": {
+        "level1": {
+          "level2": ["a", "b", "c"],
+          "flag": true,
+          "empty": null
+        }
+      }
+    },
+    {
+      "id": "T-005",
+      "kind": "date",
+      "title": "时间",
+      "value": "2026-12-27",
+      "note": "测试日期字段原样读取"
+    }
+  ],
+  "files_in_package": [
+    "README.md",
+    "test.json",
+    "test_report.md"
+  ]
+}
