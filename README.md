@@ -14,6 +14,7 @@ trading-mentor-ai-github-test/
 ├── test.json          # 结构化测试数据（5 条记录，含中文与嵌套结构）
 ├── test_report.md     # 完整测试报告（测试目的、步骤、判定标准）
 ├── 07_SHA256清单.md   # 完整 SHA-256 清单（全部文件 + zip）
+├── AUDIT_MANIFEST.json # 机器可读清单：路径 / 大小 / SHA-256 / commit
 └── test_package.zip   # 压缩包：包含 README.md / test.json / test_report.md
 ```
 
@@ -25,6 +26,7 @@ trading-mentor-ai-github-test/
 | test.json | 5 条结构化测试记录：ASCII 标记、数字、中文、嵌套结构、日期 |
 | test_report.md | 测试报告：测试目的、步骤、判定标准 |
 | 07_SHA256清单.md | 完整 SHA-256 清单（4 个文件 + 复算方法） |
+| AUDIT_MANIFEST.json | 机器可读清单（路径/大小/SHA-256/commit），供独立核对 |
 | test_package.zip | ZIP 压缩包，内含 README.md / test.json / test_report.md |
 
 ## 验证要点（给复读者）
