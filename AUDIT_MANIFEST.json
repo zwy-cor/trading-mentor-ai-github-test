@@ -6,6 +6,7 @@
   "branch": "main",
   "visibility": "public",
   "generated_at": "2026-12-27T21:00:00+08:00",
+  "commit": "cc80990602e03d8e2f571d2ebf7a37086f7afe4f",
   "round": 2,
   "test_scope": "GitHub public repo direct file reading (no ZIP dependency)",
   "checksum_algorithm": "SHA-256",
