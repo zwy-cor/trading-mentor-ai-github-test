@@ -10,7 +10,7 @@
 
 | 文件 | 大小（字节） | SHA-256 |
 |---|---:|---|
-| README.md | 2072 | `8d98696d4d5dced29d64562ad353a8b0599b7f9fd6f0d8532f3956e822f6613b` |
+| README.md | 2348 | `1487abae9e24774f16a9592f18fff01e703e8e2b178556891148cb36bed30f08` |
 | test.json | 1353 | `027cbadc98b755f0481f67fdad09f0906af807d830b91e618427ece1d50bf679` |
 | test_report.md | 见 07_SHA256清单.md | 见 07_SHA256清单.md |
 | test_package.zip | 见 07_SHA256清单.md | 见 07_SHA256清单.md |
