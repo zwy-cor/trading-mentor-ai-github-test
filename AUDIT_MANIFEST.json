@@ -1,0 +1,50 @@
+{
+  "schema": "trading-mentor-ai/github-read-test/audit-manifest/v1",
+  "repo": "zwy-cor/trading-mentor-ai-github-test",
+  "base_url": "https://github.com/zwy-cor/trading-mentor-ai-github-test",
+  "raw_base_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main",
+  "branch": "main",
+  "visibility": "public",
+  "generated_at": "2026-12-27T21:00:00+08:00",
+  "round": 2,
+  "test_scope": "GitHub public repo direct file reading (no ZIP dependency)",
+  "checksum_algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 2072,
+      "sha256": "8d98696d4d5dced29d64562ad353a8b0599b7f9fd6f0d8532f3956e822f6613b",
+      "url": "https://github.com/zwy-cor/trading-mentor-ai-github-test/blob/main/README.md",
+      "raw_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main/README.md"
+    },
+    {
+      "path": "test.json",
+      "size_bytes": 1353,
+      "sha256": "027cbadc98b755f0481f67fdad09f0906af807d830b91e618427ece1d50bf679",
+      "url": "https://github.com/zwy-cor/trading-mentor-ai-github-test/blob/main/test.json",
+      "raw_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main/test.json"
+    },
+    {
+      "path": "test_report.md",
+      "size_bytes": 3175,
+      "sha256": "1883b62918777416441443d3bb4636369eed5a3c915d5f8ff276e06fdcfa9a46",
+      "url": "https://github.com/zwy-cor/trading-mentor-ai-github-test/blob/main/test_report.md",
+      "raw_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main/test_report.md"
+    },
+    {
+      "path": "07_SHA256清单.md",
+      "size_bytes": 990,
+      "sha256": "40b23fdd7032b7a7429488dcbc5d8b907df04e3773f5b6464a3f0e2f03d14195",
+      "url": "https://github.com/zwy-cor/trading-mentor-ai-github-test/blob/main/07_SHA256清单.md",
+      "raw_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main/07_SHA256清单.md"
+    },
+    {
+      "path": "test_package.zip",
+      "size_bytes": 3873,
+      "sha256": "fb15b733a6ec20e8b9bae83141ca3cee5651e5e0d9f381c6f085685fa31cf148",
+      "url": "https://github.com/zwy-cor/trading-mentor-ai-github-test/blob/main/test_package.zip",
+      "raw_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main/test_package.zip"
+    }
+  ],
+  "note": "本清单记录仓库内 5 个文件的相对路径/大小/SHA-256。清单自身(AUDIT_MANIFEST.json)不含自身哈希。commit 见仓库 HEAD。"
+}
