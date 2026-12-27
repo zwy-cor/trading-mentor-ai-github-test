@@ -6,7 +6,6 @@
   "branch": "main",
   "visibility": "public",
   "generated_at": "2026-12-27T21:00:00+08:00",
-  "commit": "cc80990602e03d8e2f571d2ebf7a37086f7afe4f",
   "round": 2,
   "test_scope": "GitHub public repo direct file reading (no ZIP dependency)",
   "checksum_algorithm": "SHA-256",
@@ -47,5 +46,6 @@
       "raw_url": "https://raw.githubusercontent.com/zwy-cor/trading-mentor-ai-github-test/main/test_package.zip"
     }
   ],
-  "note": "本清单记录仓库内 5 个文件的相对路径/大小/SHA-256。清单自身(AUDIT_MANIFEST.json)不含自身哈希。commit 见仓库 HEAD。"
+  "note": "本清单记录仓库内 5 个文件的相对路径/大小/SHA-256。清单自身(AUDIT_MANIFEST.json)不含自身哈希。commit 见仓库 HEAD。",
+  "commit_lookup": "见仓库 HEAD（git log -1 --format=%H）或 GitHub 提交页"
 }
